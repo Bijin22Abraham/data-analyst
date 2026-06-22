@@ -1,7 +1,6 @@
 # Shipment Tracker - Power BI Dashboard
 
-## 📸Dashboard Preview
-![Report Sneak Peek](https://github.com/GitanjaliPekamwar/Shipment-Tracker-Dashboard/blob/main/Screenshot%202025-05-05%20174649.png)
+
 
 ## 📌 Project Overview
 The **Shipment Tracker** Power BI dashboard provides an interactive visualization of shipment data, helping businesses track key logistics metrics such as total shipments, transit time, warehouse capacity, and delivery performance. The dashboard is designed to improve supply chain efficiency and monitor performance trends.
@@ -38,9 +37,7 @@ The **Shipment Tracker** Power BI dashboard provides an interactive visualizatio
 The dataset was sourced from **[ Kaggle]**.
 
 ## 📝 Author
-- **Pooja Puthu Vayal**
-- **Role:** Data Analyst
-- **Contact:** [poojaprem116@gmail.com]
+- **Bijin Abraham**
 
 ---
 

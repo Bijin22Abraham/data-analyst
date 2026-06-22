@@ -3,8 +3,7 @@
 **May 2025 #DataDNA Challenge**  
 In collaboration with **Onyx Data** and **ZoomCharts**
 
-## 📸Report Preview
-![Report Sneak Peek](https://github.com/GitanjaliPekamwar/Mobile-Phone-Sales-Report-2024/blob/main/Screenshot%202025-05-24%20002144.png)
+
 ## 🏆 Project Overview
 
 This Power BI project was built as part of the **Onyx Data Challenge** (May 2025), focused on analyzing mobile phone sales data from 2024 across **India**, **Bangladesh**, **Pakistan**, and **Turkey**.
@@ -48,6 +47,6 @@ The goal: **Deliver business-ready insights** to understand **top-performing pro
 ---
 ## 👩‍💻 Author
 
-**Pooja Puthu Vayal**  
+**Bijin Abraham**  
 Data Enthusiast
 
